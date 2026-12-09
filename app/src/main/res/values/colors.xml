@@ -10,4 +10,7 @@
     <color name="btn_logout_border">#90A4AE</color>
     <!--  Validation error (Screen 2)  -->
     <color name="error_red">#D32F2F</color>
+    <!--  Activity level cards (Screen 3)  -->
+    <color name="level_card_stroke">#E0E7F1</color>
+    <color name="level_card_selected_bg">#E3F2FD</color>
 </resources>

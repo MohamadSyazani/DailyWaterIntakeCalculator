@@ -16,4 +16,28 @@
     <string name="toast_invalid_name">Please enter a valid name using letters only.</string>
     <string name="toast_empty_age">Please enter your age.</string>
     <string name="toast_invalid_age">Please enter a valid positive age.</string>
+    <!--  Screen 3: Input & Calculate  -->
+    <string name="greeting_default">Hi there 👋</string>
+    <string name="greeting_format">Hi, %1$s 👋</string>
+    <string name="input_subtitle">Tell us a little more so we can estimate your daily water intake.</string>
+    <string name="age_chip_format">Age: %1$d</string>
+    <string name="label_weight">Your weight</string>
+    <string name="hint_weight">Enter your weight</string>
+    <string name="unit_kg">kg</string>
+    <string name="label_activity_level">Activity level</string>
+    <string name="activity_helper">Pick the one that best describes a typical week.</string>
+    <string name="emoji_low">🚶</string>
+    <string name="emoji_moderate">🏃</string>
+    <string name="emoji_high">🏋️</string>
+    <string name="level_low">Low</string>
+    <string name="level_low_desc">Mostly sitting, little or no exercise</string>
+    <string name="level_moderate">Moderate</string>
+    <string name="level_moderate_desc">Light exercise 3–5 days a week</string>
+    <string name="level_high">High</string>
+    <string name="level_high_desc">Hard exercise or physical work most days</string>
+    <string name="btn_calculate">CALCULATE</string>
+    <string name="btn_logout">LOGOUT</string>
+    <string name="toast_empty_weight">Please enter your weight.</string>
+    <string name="toast_invalid_weight">Please enter a valid weight in kg (more than 0).</string>
+    <string name="toast_select_activity">Please select your activity level.</string>
 </resources>
