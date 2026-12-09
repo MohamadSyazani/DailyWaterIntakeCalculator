@@ -1,3 +1,19 @@
 <resources>
     <string name="app_name">Daily Water Intake Calculator</string>
+    <string name="header_title">Water Intake Calculator</string>
+    <!--  Screen 2: Personal Information  -->
+    <string name="personal_info_title">Personal Information</string>
+    <string name="personal_info_subtitle">Please enter your details to continue.</string>
+    <string name="label_name">Name</string>
+    <string name="hint_name">Enter your name</string>
+    <string name="label_age">Age (years)</string>
+    <string name="hint_age">Enter your age</string>
+    <string name="btn_start">START →</string>
+    <string name="cd_water_bottle">Water bottle illustration</string>
+    <!--  Validation messages (shown inline under the field and in a Toast)  -->
+    <string name="toast_empty_fields">Please enter your name and age.</string>
+    <string name="toast_empty_name">Please enter your name.</string>
+    <string name="toast_invalid_name">Please enter a valid name using letters only.</string>
+    <string name="toast_empty_age">Please enter your age.</string>
+    <string name="toast_invalid_age">Please enter a valid positive age.</string>
 </resources>
