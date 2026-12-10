@@ -37,6 +37,19 @@
     <string name="level_high_desc">Hard exercise or physical work most days</string>
     <string name="btn_calculate">CALCULATE</string>
     <string name="btn_logout">LOGOUT</string>
+    <!-- Screen 4: Result -->
+    <string name="cd_water_drop">Water drop</string>
+    <string name="result_title">Your Daily Water Intake</string>
+    <string name="result_recommended_intake">Recommended Water Intake</string>
+    <string name="result_hydration_title">Hydration Recommendation</string>
+    <string name="result_tip_drink">Drink about %1$s litres of water daily.</string>
+    <string name="result_tip_spread">Spread your intake throughout the day.</string>
+    <string name="result_tip_weather">Increase intake during hot weather or heavy physical activity.</string>
+    <string name="result_detail_name">Name</string>
+    <string name="result_detail_age">Age</string>
+    <string name="result_detail_weight">Weight</string>
+    <string name="result_detail_activity">Activity</string>
+    <string name="btn_back">BACK</string>
     <string name="toast_empty_weight">Please enter your weight.</string>
     <string name="toast_invalid_weight">Please enter a valid weight in kg (more than 0).</string>
     <string name="toast_select_activity">Please select your activity level.</string>
